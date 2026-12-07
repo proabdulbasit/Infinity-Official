@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "node api.js && node server.js",
-    "dev": "node api.js && nodemon server.js"
+    "start": "node initiate && node server.js",
+    "dev": "node initiate && nodemon server.js"
   },
   "keywords": [],
   "author": "",
